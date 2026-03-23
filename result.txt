@@ -1,0 +1,55 @@
+基于XGBoost与SHAP的乳腺癌诊断模 型构建与特征分析
+摘要
+乳腺癌是严重威胁女性生命健康的常见恶性肿瘤之一，其早期、准确的诊断对于提高患者生存率和优化临床治疗方案具有重要意义。随着医学检测技术和信息化水平的不断提升，大量高维、复杂的临床与病理数据得以积累，机器学习方法逐渐成为乳腺癌辅助诊断研究的重要工具。尽管现有研究在诊断性能方面取得了一定进展，但仍普遍存在特征利用不充分、模型泛化能力有限、决策过程缺乏可解释性以及对临床诊断代价不对称问题关注不足等不足。针对上述问题，本文构建了一种基于 XGBoost 与 SHAP 的乳腺癌诊断模型，并对关键特征进行了系统分析。首先，对原始数据进行规范化预处理和特征筛选，以降低噪声干扰并提升数据质量。随后，选用 XGBoost 作为核心分类模型，充分发挥其在处理高维非线性数据和类别不平衡问题方面的优势，通过超参数优化提高模型的整体性能与稳定性。在此基础上，引入 SHAP 可解释性分析框架，从全局和个体两个层面对模型预测结果进行解释，量化各特征对乳腺癌诊断结果的贡献程度，并分析特征重要性的稳定性和一致性。该方法有效缓解了集成学习模型决策过程中的“黑盒”问题，为模型结果的医学合理性提供了依据。实验结果表明，所构建模型在准确率、灵敏度、特异度以及 ROC 曲线下面积等多项评价指标上均表现良好，相较于对比模型具有明显优势，尤其在降低漏诊风险方面体现出较高的临床应用价值。研究结果表明，结合 XGBoost 的高性能建模能力与 SHAP 的可解释性分析方法，能够在保证诊断精度的同时提升模型透明度，为乳腺癌智能诊断与临床决策支持提供了一种具有实际意义的研究思路和技术路径。
+
+关键词：乳腺癌诊断；XGBoost；SHAP；特征分析；机器学习；临床决策支持；Stacking
+ABSTRACT
+Breast cancer is one of the most prevalent malignant tumors threatening women’s health worldwide, and its early and accurate diagnosis plays a critical role in improving patient survival rates and optimizing clinical treatment strategies. With the rapid development of medical data acquisition technologies, machine learning methods have been widely applied to breast cancer diagnosis tasks, demonstrating superior performance compared with traditional statistical approaches. However, existing diagnostic models still suffer from several limitations, including insufficient utilization of feature information, limited generalization ability, lack of transparency in decision-making processes, and inadequate consideration of asymmetric diagnostic costs in clinical scenarios. To address these challenges, this study proposes a breast cancer diagnosis model based on XGBoost combined with SHAP feature interpretation and analysis. First, standardized data preprocessing and feature screening are performed to reduce noise and redundancy in the original dataset. XGBoost is then employed as the core classification algorithm due to its strong capability in handling high-dimensional, nonlinear, and imbalanced data. Through systematic hyperparameter tuning and model optimization, the proposed model achieves improved diagnostic performance and robustness. Furthermore, the SHAP framework is introduced to quantify the contribution of each feature to the model’s predictions at both global and individual levels. By analyzing SHAP values, key pathological features influencing breast cancer diagnosis are identified, and the stability and consistency of feature importance are further examined. This interpretability analysis effectively mitigates the “black-box” nature of ensemble learning models and enhances clinicians’ trust in model-assisted decision-making. Experimental results demonstrate that the proposed approach achieves high accuracy, sensitivity, specificity, and area under the ROC curve, outperforming several baseline models. In particular, the model shows a significant advantage in reducing false-negative rates, which is crucial for clinical safety. Overall, this study provides an effective and interpretable machine learning framework for breast cancer diagnosis, offering practical value for clinical decision support and potential guidance for feature selection and risk assessment in medical applications.
+
+Keywords: Breast cancer diagnosis, XGBoost, SHAP, Feature interpretation, Machine learning, Clinical decision support
+大纲
+第一章 选题的背景与意义
+1.1 背景
+1.1.1 乳腺癌是威胁女性健康的重要疾病，临床诊断准确性直接关系患者生命安全。
+1.1.2 机器学习模型虽已广泛应用于病理分析，但仍存在模型决策“黑盒化”、诊断代价不对称等问题。
+1.2 意义
+1.2.1 技术创新意义
+1.2.2 临床应用价值
+1.2.3 可解释性价值
+第二章 研究现状
+2.1 基于 Stacking 集成学习的乳腺癌诊断研究现状
+2.2 自监督深度学习在乳腺癌影像诊断中的应用与不足
+2.3 XGBoost 在高维非线性数据建模中的应用研究
+2.4 启发式算法对 XGBoost 超参数优化的研究进展
+2.5 SHAP 框架在模型可解释性分析中的应用
+2.6 医疗诊断中评估指标选择及不平衡样本处理方法研究
+第三章 研究的基本内容与拟解决的主要问题
+3.1 研究基本内容
+3.1.1 基于 SHAP 稳定性反馈的特征精炼研究
+3.1.2 多算法异构 Stacking 集成架构构建
+3.1.3 面向医疗安全的代价敏感学习优化
+3.1.4 模型多维度评估与可视化解释
+3.2 拟解决的主要问题
+3.2.1 特征工程的盲目性问题
+3.2.2 模型决策的“黑盒”与信任问题
+3.2.3 临床漏诊风险的控制问题
+第四章 研究的方法与技术路线
+4.1 研究方法
+4.1.1 文献研究法
+4.1.2 博弈论归因分析法
+4.1.3 集成学习方法
+4.1.4 对比实验法
+4.2 技术路线
+4.2.1 数据预处理阶段
+4.2.2 特征精炼阶段
+4.2.3 模型构建阶段
+4.2.4 评估与解释阶段
+第五章 研究的总体安排与进度
+5.1 2025/12/01-2025/01/30
+5.2 2026/02/01-2026/03/01
+5.3 2026/03/01-2026/04/01
+5.4 2026/04/01-2026/04/15
+5.5 2026/04/15-2026/04/21
+5.6 2026/04/21-2026/04/30
+5.7 2026/05/01-2026/05/10
+5.8 2026/05/10-2026/05/15

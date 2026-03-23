@@ -1,0 +1,52 @@
+[
+    {
+        "type": "human",
+        "data": {
+            "content": "我身高175，给我尺码推荐",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "human",
+            "name": null,
+            "id": null
+        }
+    },
+    {
+        "type": "ai",
+        "data": {
+            "content": "根据您提供的身高175cm，结合参考资料中的尺码推荐表：\n\n- 身高165–175cm，体重115–135斤，建议尺码L  \n- 身高170–178cm，体重130–150斤，建议尺码XL  \n\n由于您的身高正好处于两个区间交界处（175cm），**最终尺码还需结合您的体重**：\n\n- 如果您的体重在 **115–135斤之间**，推荐选择 **L 码**；  \n- 如果您的体重在 **130–150斤之间**（尤其是接近或超过135斤），则更建议选择 **XL 码**。\n\n如能提供体重信息，可给出更精准的推荐。",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "ai",
+            "name": null,
+            "id": null,
+            "tool_calls": [],
+            "invalid_tool_calls": [],
+            "usage_metadata": null
+        }
+    },
+    {
+        "type": "human",
+        "data": {
+            "content": "我叫杨伟钊，身高175，给我尺码推荐",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "human",
+            "name": null,
+            "id": null
+        }
+    },
+    {
+        "type": "ai",
+        "data": {
+            "content": "您好，杨伟钊！根据您提供的身高 **175cm**，结合《尺码推荐.txt》中的标准：\n\n- **身高165–175cm，体重115–135斤 → 建议尺码 L**  \n- **身高170–178cm，体重130–150斤 → 建议尺码 XL**\n\n由于您的身高正好处于两个区间的重叠区域（175cm），**最终尺码需参考您的体重**：\n\n- 若您体重在 **115–135斤** 之间，推荐选 **L 码**；  \n- 若体重在 **130–150斤**（尤其是 ≥135斤），则更合适选 **XL 码**。\n\n如方便提供体重，我可以帮您进一步精准推荐！",
+            "additional_kwargs": {},
+            "response_metadata": {},
+            "type": "ai",
+            "name": null,
+            "id": null,
+            "tool_calls": [],
+            "invalid_tool_calls": [],
+            "usage_metadata": null
+        }
+    }
+]
